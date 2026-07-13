@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: Arial, Helvetica, "Helvetica Neue", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "House of Cards", "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Natural Green Palette & Premium Accents */
+  --color-brand-primary: #16A34A;
+  --color-brand-secondary: #166534;
+  --color-brand-accent: #22C55E;
+  --color-brand-soft: #DCFCE7;
+  
+  --color-success-green: #15803D;
+  --color-warning-amber: #D97706;
+  --color-danger-crimson: #DC2626;
+
+  --color-bg-warm: #F8FAF8;
+  --color-bg-sage: #F1F8F4;
+  --color-card-white: #FFFFFF;
+  --color-border-soft: #D1E7D7;
+
+  --color-text-deep: #0F3D2E;
+  --color-text-slate: #4B6355;
+}
+
+.dark {
+  --color-brand-primary: #22C55E;
+  --color-brand-secondary: #bbf7d0;
+  --color-brand-accent: #4ade80;
+  --color-brand-soft: #064e3b;
+  
+  --color-success-green: #4ade80;
+  --color-warning-amber: #fbbf24;
+  --color-danger-crimson: #f87171;
+
+  --color-bg-warm: #0F3D2E;
+  --color-bg-sage: #1a3d2e;
+  --color-card-white: #164e36;
+  --color-border-soft: #1B4332;
+
+  --color-text-deep: #ECFDF5;
+  --color-text-slate: #A7F3D0;
+}
+
+/* Custom premium scrollbar and standard utility adjustments */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #1B4332;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #4ade80;
+}
+
+/* Glassmorphism styling helpers */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(209, 231, 215, 0.5);
+}
+
+.dark .glass-panel {
+  background: rgba(16, 32, 22, 0.85);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(27, 67, 50, 0.5);
+}
+
+/* Base custom interactive states */
+.btn-ripple {
+  position: relative;
+  overflow: hidden;
+}

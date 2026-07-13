@@ -1,0 +1,6 @@
+{
+  "name": "🌿 LHMS | Lecture Hall Management",
+  "description": "A premium full-stack university-grade Lecture Hall Management System (LHMS) powered by Gemini AI recommendations, live occupancy boards, weekly scheduling grids, and automated SMS watchdogs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
